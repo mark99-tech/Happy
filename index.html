@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Princess Day, Sana</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffd6e8, #ffeaf6);
+            overflow-x: hidden;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-top: 40px;
+            color: #ff5fa2;
+            text-shadow: 0 0 10px #ffb7d5;
+            animation: fadeIn 2s ease;
+        }
+        .crown {
+            display: block;
+            margin: 0 auto;
+            font-size: 3rem;
+            animation: float 3s infinite ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+        .photo-frame {
+            width: 250px;
+            height: 250px;
+            border-radius: 20px;
+            margin: 30px auto;
+            background: rgba(255, 255, 255, 0.7);
+            box-shadow: 0 0 20px #ffc2e8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            animation: glow 3s infinite alternate;
+        }
+        @keyframes glow {
+            from { box-shadow: 0 0 15px #ffb7d5; }
+            to { box-shadow: 0 0 25px #ff7fbc; }
+        }
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .message {
+            width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 0 15px #ffb9d8;
+            text-align: center;
+            font-size: 1.2rem;
+            color: #ff4b94;
+            line-height: 1.7;
+            animation: fadeIn 2s ease;
+        }
+        .btn-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .cute-btn {
+            padding: 12px 25px;
+            background: #ff7fbc;
+            border: none;
+            border-radius: 15px;
+            color: white;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: 0 0 10px #ff9ac9;
+            transition: 0.2s;
+        }
+        .cute-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px #ff69b4;
+        }
+        footer {
+            text-align: center;
+            margin: 40px 0 20px;
+            font-size: 1rem;
+            color: #d64785;
+        }
+        /* Floating Hearts */
+        .heart {
+            position: fixed;
+            bottom: -20px;
+            color: #ff5fa2;
+            font-size: 20px;
+            animation: floatHearts 4s linear infinite;
+        }
+        @keyframes floatHearts {
+            0% { transform: translateY(0) translateX(0); opacity: 1; }
+            100% { transform: translateY(-600px) translateX(50px); opacity: 0; }
+        }
+        /* Extra Effects Added */
+        .shimmer {
+            background: linear-gradient(90deg, #ff8ac4, #ffffff, #ff8ac4);
+            background-size: 200% auto;
+            color: #ff4b94;
+            animation: shimmerMove 3s linear infinite;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        @keyframes shimmerMove {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+        .fade-up {
+            animation: fadeUp 1.8s ease forwards;
+            opacity: 0;
+        }
+        @keyframes fadeUp {
+            0% { transform: translateY(40px); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+        .typewriter {
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 3px solid #ff4b94;
+            animation: typing 4s steps(40) forwards, blink .7s infinite;
+        }
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+        @keyframes blink {
+            50% { border-color: transparent; }
+        }
+        .sparkle-bg {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            pointer-events: none;
+            background-image: radial-gradient(circle, rgba(255,255,255,0.7) 2px, transparent 2px);
+            background-size: 50px 50px;
+            animation: sparkleMove 6s linear infinite;
+        }
+        @keyframes sparkleMove {
+            from { background-position: 0 0; }
+            to { background-position: 200px 200px; }
+        }
+        @keyframes fadeOut {
+            from { opacity: 1; transform: translateY(0); }
+            to { opacity: 0; transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body>
+    <audio autoplay loop src="music.mp3"></audio>
+    <div class="sparkle-bg"></div>
+    <div class="crown">👑</div>
+
+    <h1 class="shimmer fade-up">Happy Princess Day,<br> My Beautiful Princess Sana 💖</h1>
+
+    <div class="photo-frame">
+        <img src="sana.jpg" alt="Princess Sana" />
+    </div>
+
+    <div class="message fade-up typewriter">
+        To my most beautiful princess Sana — thank you for filling my life with magic, joy, and endless love.
+        Today is your special day, my love. You deserve every bit of happiness, softness, and affection in the world.
+
+        <br><br>
+        <strong>I love you more than words, more than time, more than forever. 💗</strong>
+    </div>
+
+    <div class="btn-container">
+        <button class="cute-btn" onclick="surprise()">Tap for a Surprise 🎁</button>
+        <button class="cute-btn" onclick="love()">I Love You ❤️</button>
+    </div>
+
+    <footer>Made with all my love, only for you, my princess Sana 💕</footer>
+
+    <div style="text-align:center; font-size:1.3rem; color:#ff4b94; margin-bottom:30px; animation:fadeIn 2s ease;">
+        From your Bear 🐻💖
+    </div>
+
+    <!-- Soft Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="" type="audio/mp3">
+    </audio>
+
+    <button onclick="toggleMusic()" style="position:fixed; bottom:20px; right:20px; padding:10px 15px; background:#ff8fcf; border:none; border-radius:10px; color:white; box-shadow:0 0 10px #ff69b4; cursor:pointer;">🎶 Music</button>
+
+    <script>
+        function surprise() {
+            confetti();
+            showPopup();
+        }
+        function love() {
+            alert('I love you so much, Sana ❤️');
+        }
+        function confetti() {
+            for (let i = 0; i < 30; i++) {
+                let heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.style.left = Math.random() * window.innerWidth + 'px';
+                heart.innerHTML = '❤️';
+                document.body.appendChild(heart);
+                setTimeout(() => heart.remove(), 5000);
+            }
+        }
+        function showPopup() {
+            let popup = document.createElement('div');
+            popup.style.position = 'fixed';
+            popup.style.left = '50%';
+            popup.style.top = '50%';
+            popup.style.transform = 'translate(-50%, -50%)';
+            popup.style.padding = '20px';
+            popup.style.background = 'rgba(255,255,255,0.95)';
+            popup.style.borderRadius = '15px';
+            popup.style.boxShadow = '0 0 20px #ffb7d5';
+            popup.style.textAlign = 'center';
+            popup.innerHTML = '<h2 style="color:#ff5fa2; margin:0 0 10px">Surprise for Sana 🎁</h2><p style="color:#ff4b94;">You are my princess. Open your heart, baby 💖</p><button style="margin-top:12px; padding:8px 12px; border-radius:10px; border:none; background:#ff7fbc; color:white; cursor:pointer" onclick="this.parentElement.remove()">Close</button>';
+            document.body.appendChild(popup);
+        }
+        function toggleMusic() {
+            let music = document.getElementById('bgMusic');
+            if (music.paused) music.play(); else music.pause();
+        }
+
+        /* Sparkle Click Effect */
+        document.addEventListener('click', function(e) {
+            let sparkle = document.createElement('div');
+            sparkle.innerHTML = '✨';
+            sparkle.style.position = 'fixed';
+            sparkle.style.left = e.clientX + 'px';
+            sparkle.style.top = e.clientY + 'px';
+            sparkle.style.fontSize = '24px';
+            sparkle.style.animation = 'fadeOut 1s ease forwards';
+            document.body.appendChild(sparkle);
+            setTimeout(() => sparkle.remove(), 1000);
+        });
+
+        /* Glitter Animation */
+        setInterval(() => {
+            let glitter = document.createElement('div');
+            glitter.innerHTML = '🌟';
+            glitter.style.position = 'fixed';
+            glitter.style.left = Math.random() * window.innerWidth + 'px';
+            glitter.style.top = '-20px';
+            glitter.style.fontSize = '18px';
+            glitter.style.color = '#ffb7e6';
+            glitter.style.animation = 'floatHearts 4s linear forwards';
+            document.body.appendChild(glitter);
+            setTimeout(() => glitter.remove(), 4000);
+        }, 800);
+    </script>
+</body>
+</html>
